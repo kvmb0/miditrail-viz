@@ -1,4 +1,4 @@
-# Black MIDI Visualizer
+# MIDITrail viz
 
 3D Black MIDI visualizer in one `index.html` file.
 No install, no build.
